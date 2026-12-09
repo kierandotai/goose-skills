@@ -1,3 +1,5 @@
+**Looking for the standalone playbooks?** Start with [Local marketing skills](local-skills/README.md). These eight skills use public web tools and local files and require no GooseWorks account, API key or MCP server.
+
 <div align="center">
 <img width="3148" height="1828" alt="CleanShot 2026-07-13 at 20 15 47@2x" src="https://github.com/user-attachments/assets/4984e98c-d53e-4191-a64a-59533cbc0847" />
 <img width="3350" height="1802" alt="CleanShot 2026-07-13 at 20 16 54@2x" src="https://github.com/user-attachments/assets/2e912363-8f86-4754-adc9-d6b23f798abd" />
